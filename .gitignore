@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# 虚拟环境
+venv/
+.venv/
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# 运行时数据（本地生成，无需提交）
+data/uploads/
+data/vectorstores/
+data/metadata/
+data/sessions/
+data/graphs/
+
+# 保留目录占位文件
+!data/.gitkeep
+!data/**/.gitkeep
+
+# Cursor / 本地工具相关（如存在）
+.cursor/
+agent-transcripts/
+terminals/
+
+# 评测/运行产物
+eval_outputs_*/
+rag.zip
+

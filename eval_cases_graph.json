@@ -1,0 +1,375 @@
+[
+  {
+    "id": "graph_case_01_beijing_data_role_count_and_degree",
+    "question": "北京数据治理专员岗招多少人，最低学历要求是什么？",
+    "question_type": "cross_chunk",
+    "gold_targets": [
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 2
+      },
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 3
+      }
+    ],
+    "graph_focus_entities": [
+      "北京",
+      "数据治理专员岗",
+      "本科"
+    ],
+    "graph_focus_relations": [
+      "planned_hires",
+      "requires_skill"
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "数据治理专员岗",
+      "18",
+      "本科"
+    ],
+    "reference_answer": "北京数据治理专员岗计划招聘 18 人，最低学历要求为本科及以上。"
+  },
+  {
+    "id": "graph_case_02_hotline_city_and_count",
+    "question": "要求普通话二级甲等的岗位在哪个城市，一共招多少人？",
+    "question_type": "multi_hop",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 4
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 3
+      }
+    ],
+    "graph_focus_entities": [
+      "普通话二级甲等",
+      "政务热线运营岗",
+      "北京"
+    ],
+    "graph_focus_relations": [
+      "requires_skill",
+      "planned_hires"
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "政务热线运营岗",
+      "25",
+      "普通话二级甲等"
+    ],
+    "reference_answer": "要求普通话二级甲等的是北京的政务热线运营岗，该岗位计划招聘 25 人。"
+  },
+  {
+    "id": "graph_case_03_hangzhou_material_and_count",
+    "question": "杭州哪个岗位需要额外提交写作样例，这个岗位招多少人？",
+    "question_type": "cross_chunk",
+    "gold_targets": [
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 5
+      },
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 9
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 8
+      }
+    ],
+    "graph_focus_entities": [
+      "杭州",
+      "产业政策研究岗",
+      "政策分析写作样例"
+    ],
+    "graph_focus_relations": [
+      "requires_material",
+      "planned_hires"
+    ],
+    "expected_answer_keywords": [
+      "杭州",
+      "产业政策研究岗",
+      "政策分析写作样例",
+      "12"
+    ],
+    "reference_answer": "杭州需要额外提交写作样例的是产业政策研究岗，该岗位计划招聘 12 人。"
+  },
+  {
+    "id": "graph_case_04_chengdu_dorm_and_deadline",
+    "question": "提供集体宿舍的是哪个城市，它的报名截止时间是什么时候？",
+    "question_type": "cross_chunk",
+    "gold_targets": [
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 17
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 22
+      }
+    ],
+    "graph_focus_entities": [
+      "成都",
+      "集体宿舍"
+    ],
+    "graph_focus_relations": [
+      "offers_benefit",
+      "registration_deadline"
+    ],
+    "expected_answer_keywords": [
+      "成都",
+      "集体宿舍",
+      "2026-04-17 18:00"
+    ],
+    "reference_answer": "提供集体宿舍的是成都，报名截止时间为 2026-04-17 18:00。"
+  },
+  {
+    "id": "graph_case_05_graduate_role_and_count",
+    "question": "2026届应届生在成都只能报哪个岗位，这个岗位招多少人？",
+    "question_type": "cross_chunk",
+    "gold_targets": [
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 2
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 11
+      }
+    ],
+    "graph_focus_entities": [
+      "成都",
+      "应届生",
+      "民生服务专员岗"
+    ],
+    "graph_focus_relations": [
+      "related_to",
+      "planned_hires"
+    ],
+    "expected_answer_keywords": [
+      "成都",
+      "民生服务专员岗",
+      "26"
+    ],
+    "reference_answer": "2026 届应届生在成都只能报名民生服务专员岗，该岗位计划招聘 26 人。"
+  },
+  {
+    "id": "graph_case_06_beijing_shanghai_no_paper_and_deadlines",
+    "question": "北京和上海在终面前都不需要纸质材料，它们的报名截止时间分别是什么时候？",
+    "question_type": "multi_hop",
+    "gold_targets": [
+      {
+        "file_name": "05_面试与录用流程（测试版）.txt",
+        "source_segment_index": 5
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 19
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 20
+      }
+    ],
+    "graph_focus_entities": [
+      "北京",
+      "上海",
+      "纸质材料",
+      "终面"
+    ],
+    "graph_focus_relations": [
+      "registration_deadline",
+      "related_to"
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "2026-04-15 18:00",
+      "上海",
+      "2026-04-18 18:00"
+    ],
+    "reference_answer": "北京和上海在终面前都不需要纸质材料；北京的报名截止时间是 2026-04-15 18:00，上海的报名截止时间是 2026-04-18 18:00。"
+  },
+  {
+    "id": "graph_case_07_shanghai_skills_and_benefit",
+    "question": "上海数字政务助理岗看重什么能力，上海是否提供宿舍？",
+    "question_type": "cross_chunk",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 5
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 15
+      }
+    ],
+    "graph_focus_entities": [
+      "上海",
+      "数字政务助理岗",
+      "跨部门沟通",
+      "宿舍"
+    ],
+    "graph_focus_relations": [
+      "requires_skill",
+      "offers_benefit"
+    ],
+    "expected_answer_keywords": [
+      "上海",
+      "数据报表整理",
+      "跨部门沟通",
+      "不提供宿舍"
+    ],
+    "reference_answer": "上海数字政务助理岗看重数据报表整理和跨部门沟通能力；上海不提供宿舍。"
+  },
+  {
+    "id": "graph_case_08_hangzhou_shift_and_deadline",
+    "question": "杭州需要接受轮班的岗位是哪一个，报名最晚截止到什么时候？",
+    "question_type": "cross_chunk",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 8
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 21
+      },
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 1
+      }
+    ],
+    "graph_focus_entities": [
+      "杭州",
+      "城市运行分析岗",
+      "轮班"
+    ],
+    "graph_focus_relations": [
+      "requires_shift",
+      "registration_deadline"
+    ],
+    "expected_answer_keywords": [
+      "杭州",
+      "城市运行分析岗",
+      "轮班",
+      "2026-04-20 18:00"
+    ],
+    "reference_answer": "杭州需要接受轮班的岗位是城市运行分析岗，报名最晚截止到 2026-04-20 18:00。"
+  },
+  {
+    "id": "graph_case_09_city_with_most_positions_and_hotline_requirement",
+    "question": "总招聘人数最多的是哪个城市，这个城市的热线岗位有什么额外要求？",
+    "question_type": "multi_hop",
+    "gold_targets": [
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 1
+      },
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 4
+      }
+    ],
+    "graph_focus_entities": [
+      "北京",
+      "政务热线运营岗",
+      "普通话二级甲等"
+    ],
+    "graph_focus_relations": [
+      "total_hiring",
+      "requires_skill"
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "75",
+      "普通话二级甲等"
+    ],
+    "reference_answer": "总招聘人数最多的是北京，共 75 人；北京的政务热线运营岗要求普通话达到二级甲等。"
+  },
+  {
+    "id": "graph_case_10_total_stages_and_material_stage",
+    "question": "招聘流程一共有几个阶段，纸质材料通常在哪个阶段之后才提交？",
+    "question_type": "cross_chunk",
+    "gold_targets": [
+      {
+        "file_name": "05_面试与录用流程（测试版）.txt",
+        "source_segment_index": 2
+      },
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 4
+      }
+    ],
+    "graph_focus_entities": [
+      "招聘流程",
+      "纸质材料",
+      "终面",
+      "资格复审"
+    ],
+    "graph_focus_relations": [
+      "related_to"
+    ],
+    "expected_answer_keywords": [
+      "六个阶段",
+      "终面",
+      "资格复审"
+    ],
+    "reference_answer": "招聘流程共六个阶段；纸质材料通常在进入终面或资格复审阶段后再按通知提交。"
+  },
+  {
+    "id": "graph_case_11_chengdu_shift_role_and_benefit",
+    "question": "成都接受轮班和节假日排班的是哪个岗位，成都还提供什么住宿福利？",
+    "question_type": "cross_chunk",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 13
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 17
+      }
+    ],
+    "graph_focus_entities": [
+      "成都",
+      "内容审核协调岗",
+      "集体宿舍"
+    ],
+    "graph_focus_relations": [
+      "requires_shift",
+      "offers_benefit"
+    ],
+    "expected_answer_keywords": [
+      "成都",
+      "内容审核协调岗",
+      "集体宿舍"
+    ],
+    "reference_answer": "成都接受轮班和节假日排班的是内容审核协调岗；成都提供集体宿舍。"
+  },
+  {
+    "id": "graph_case_12_results_notification_timeline",
+    "question": "笔试和面试结果一般分别多久通知？",
+    "question_type": "single_hop",
+    "gold_targets": [
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 7
+      }
+    ],
+    "graph_focus_entities": [
+      "笔试",
+      "面试",
+      "结果通知"
+    ],
+    "graph_focus_relations": [
+      "related_to"
+    ],
+    "expected_answer_keywords": [
+      "5个工作日",
+      "3个工作日"
+    ],
+    "reference_answer": "笔试结果一般在考试结束后 5 个工作日内通知，面试结果一般在面试结束后 3 个工作日内通知。"
+  }
+]

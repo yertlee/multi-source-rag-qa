@@ -1,0 +1,359 @@
+[
+  {
+    "id": "case_01_beijing_data_governance_count",
+    "question": "北京的数据治理专员岗招多少人？",
+    "gold_targets": [
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 2
+      },
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 0
+      }
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "数据治理专员",
+      "18"
+    ],
+    "reference_answer": "北京数据治理专员岗招聘 18 人。"
+  },
+  {
+    "id": "case_02_beijing_hotline_requirement",
+    "question": "北京政务热线运营岗是否有普通话要求？",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 4
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 3
+      }
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "政务热线运营岗",
+      "普通话",
+      "二级甲等"
+    ],
+    "reference_answer": "有，要求普通话达到二级甲等；若具备一年以上热线客服经验也可以。"
+  },
+  {
+    "id": "case_03_shanghai_community_preference",
+    "question": "上海社区服务联络岗更偏好什么背景？",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 7
+      },
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 1
+      }
+    ],
+    "expected_answer_keywords": [
+      "上海",
+      "社区服务联络岗",
+      "社会工作",
+      "心理学",
+      "社会学",
+      "沪语"
+    ],
+    "reference_answer": "上海社区服务联络岗更偏好社会工作、心理学、社会学相关背景，会沪语或有社区活动组织经验者优先。"
+  },
+  {
+    "id": "case_04_hangzhou_extra_material",
+    "question": "杭州产业政策研究岗需要额外提交什么材料？",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 9
+      },
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 5
+      },
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 1
+      }
+    ],
+    "expected_answer_keywords": [
+      "杭州",
+      "产业政策研究岗",
+      "政策分析",
+      "写作样例"
+    ],
+    "reference_answer": "杭州产业政策研究岗需要额外提交一份 2000 字以内的政策分析写作样例。"
+  },
+  {
+    "id": "case_05_chengdu_shift_requirement",
+    "question": "成都内容审核协调岗是否接受轮班？",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 13
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 12
+      }
+    ],
+    "expected_answer_keywords": [
+      "成都",
+      "内容审核协调岗",
+      "轮班"
+    ],
+    "reference_answer": "接受，成都内容审核协调岗需要接受轮班和节假日排班。"
+  },
+  {
+    "id": "case_06_city_with_most_positions",
+    "question": "哪个城市总招聘人数最多？",
+    "gold_targets": [
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 1
+      }
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "75"
+    ],
+    "reference_answer": "北京的总招聘人数最多，为 75 人。"
+  },
+  {
+    "id": "case_07_city_with_least_positions",
+    "question": "哪个城市总招聘人数最少？",
+    "gold_targets": [
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 1
+      }
+    ],
+    "expected_answer_keywords": [
+      "杭州",
+      "50"
+    ],
+    "reference_answer": "杭州的总招聘人数最少，为 50 人。"
+  },
+  {
+    "id": "case_08_earliest_registration_city",
+    "question": "最早开始报名的是哪个城市？",
+    "gold_targets": [
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 1
+      }
+    ],
+    "expected_answer_keywords": [
+      "北京"
+    ],
+    "reference_answer": "最早开始报名的是北京。"
+  },
+  {
+    "id": "case_09_latest_deadline_city",
+    "question": "最晚截止报名的是哪个城市？",
+    "gold_targets": [
+      {
+        "file_name": "01_联合招聘总览（测试版）.pdf",
+        "source_segment_index": 1
+      }
+    ],
+    "expected_answer_keywords": [
+      "杭州"
+    ],
+    "reference_answer": "最晚截止报名的是杭州。"
+  },
+  {
+    "id": "case_10_beijing_shanghai_deadlines",
+    "question": "北京和上海的报名截止时间分别是什么时候？",
+    "gold_targets": [
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 19
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 20
+      }
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "2026-04-15 18:00",
+      "上海",
+      "2026-04-18 18:00"
+    ],
+    "reference_answer": "北京的报名截止时间是 2026-04-15 18:00，上海的报名截止时间是 2026-04-18 18:00。"
+  },
+  {
+    "id": "case_11_graduate_policy_chengdu",
+    "question": "2026届应届生能不能报成都所有岗位？",
+    "gold_targets": [
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 2
+      }
+    ],
+    "expected_answer_keywords": [
+      "不能",
+      "成都",
+      "民生服务专员岗"
+    ],
+    "reference_answer": "不能。成都岗位以社会招聘为主，2026 届应届生仅可报名民生服务专员岗。"
+  },
+  {
+    "id": "case_12_max_positions_per_candidate",
+    "question": "每位考生最多可以申请几个岗位？",
+    "gold_targets": [
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 3
+      }
+    ],
+    "expected_answer_keywords": [
+      "3",
+      "岗位"
+    ],
+    "reference_answer": "每位考生最多可以申请 3 个岗位。"
+  },
+  {
+    "id": "case_13_paper_material_stage",
+    "question": "首轮网上报名阶段需要提交纸质材料吗？",
+    "gold_targets": [
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 4
+      }
+    ],
+    "expected_answer_keywords": [
+      "首轮",
+      "不提交",
+      "纸质材料"
+    ],
+    "reference_answer": "不需要，首轮网上报名阶段不提交纸质材料。"
+  },
+  {
+    "id": "case_14_total_recruitment_stages",
+    "question": "整个招聘流程一共分几个阶段？",
+    "gold_targets": [
+      {
+        "file_name": "05_面试与录用流程（测试版）.txt",
+        "source_segment_index": 2
+      }
+    ],
+    "expected_answer_keywords": [
+      "六个阶段"
+    ],
+    "reference_answer": "整个招聘流程共分为六个阶段。"
+  },
+  {
+    "id": "case_15_interview_rounds",
+    "question": "结构化面试一般有几轮？",
+    "gold_targets": [
+      {
+        "file_name": "05_面试与录用流程（测试版）.txt",
+        "source_segment_index": 4
+      }
+    ],
+    "expected_answer_keywords": [
+      "两轮"
+    ],
+    "reference_answer": "结构化面试一般为两轮。"
+  },
+  {
+    "id": "case_16_city_with_dorm",
+    "question": "哪个城市提供宿舍？",
+    "gold_targets": [
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 17
+      }
+    ],
+    "expected_answer_keywords": [
+      "成都",
+      "宿舍",
+      "集体宿舍"
+    ],
+    "reference_answer": "成都提供集体宿舍。"
+  },
+  {
+    "id": "case_17_hangzhou_operation_shift",
+    "question": "杭州城市运行分析岗对工作安排有什么要求？",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 8
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 7
+      }
+    ],
+    "expected_answer_keywords": [
+      "杭州",
+      "城市运行分析岗",
+      "轮班"
+    ],
+    "reference_answer": "杭州城市运行分析岗要求能接受轮班，并熟悉基础数据统计、事件跟踪和日报汇总机制。"
+  },
+  {
+    "id": "case_18_shanghai_digital_skills",
+    "question": "上海数字政务助理岗看重什么能力？",
+    "gold_targets": [
+      {
+        "file_name": "02_岗位资格要求（测试版）.docx",
+        "source_segment_index": 5
+      },
+      {
+        "file_name": "03_岗位计划与福利明细（测试版）.xlsx",
+        "source_segment_index": 4
+      }
+    ],
+    "expected_answer_keywords": [
+      "上海",
+      "数字政务助理岗",
+      "数据报表整理",
+      "跨部门沟通"
+    ],
+    "reference_answer": "上海数字政务助理岗看重数据报表整理能力和跨部门沟通能力。"
+  },
+  {
+    "id": "case_19_no_paper_before_final",
+    "question": "哪些城市在终面前不要求纸质材料？",
+    "gold_targets": [
+      {
+        "file_name": "05_面试与录用流程（测试版）.txt",
+        "source_segment_index": 5
+      }
+    ],
+    "expected_answer_keywords": [
+      "北京",
+      "上海",
+      "终面前",
+      "不要求",
+      "纸质材料"
+    ],
+    "reference_answer": "北京和上海在终面前不要求纸质材料。"
+  },
+  {
+    "id": "case_20_result_notification_speed",
+    "question": "笔试和面试结果一般多久通知？",
+    "gold_targets": [
+      {
+        "file_name": "04_报名政策FAQ（测试版）.md",
+        "source_segment_index": 7
+      }
+    ],
+    "expected_answer_keywords": [
+      "笔试",
+      "5",
+      "工作日",
+      "面试",
+      "3",
+      "工作日"
+    ],
+    "reference_answer": "笔试结果一般在 5 个工作日内通知，面试结果一般在 3 个工作日内通知。"
+  }
+]

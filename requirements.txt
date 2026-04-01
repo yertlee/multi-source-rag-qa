@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+pypdf
+python-docx
+openpyxl
+faiss-cpu
+sentence-transformers
+openai
+networkx
